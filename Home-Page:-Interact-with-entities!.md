@@ -21,7 +21,7 @@ Below, you'll see a screen shot of good input filters:
 
 And below, you'll see a screen shot of how the home page will look like after clicking "Submit search filters!" for people:
 
-## Interactions with other users after search:
+### Interactions with other users after search:
 
 After searching, you should get a list of the users who meet your search criteria. Each user displayed should show the gender of the person through an avatar, the user's username, bio, best sport, skill level in best sport, a button to join a  one on one game with the searched user in their best sport, and the times that the user is available. Note that if the user didn't mention a sport when filling out the profile, 'Soccer' will be the default sport used for one one one games.
 
@@ -41,7 +41,7 @@ Below, you'll see a screen shot of how good input filters for a "games search" l
 
 Below, you'll see a screen shot of how the home page will look like after clicking "Submit search filters!" for games:
 
-## Interaction with other games after a search:
+### Interaction with other games after a search:
 
 After searching for games, you'll see a list of games displayed that are not yet full and the user is not currently in. The games displayed will show the following information: image of the sport, location of the event, event description, the start time of the event, the minimum skill level, maximum group size, and the number of people in the group if the current user joins.
 
