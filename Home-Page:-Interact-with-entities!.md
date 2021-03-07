@@ -1,6 +1,8 @@
 # Home Page
 
-In the home page, the logged in user has the change to search for games or users based on a set of filters. To search, first go to the first filter and choose "People" or "Games" based on whether you want to find new people to play one on one games with or find new games to participate in. After selecting "People", you should select some of the next few filters in order to get more specific people to play against, but it's not required.
+Near the top of the home page, the user has a change to create a game with filters. To do this, simply go to the top of the app, and click the button "Create game now!" to be redirected to a page with many search filters.
+
+Also, in the home page, the logged in user has the chance to search for games or users based on a set of filters. To search, first go to the first filter and choose "People" or "Games" based on whether you want to find new people to play one on one games with or find new games to participate in. After selecting "People", you should select some of the next few filters in order to get more specific people to play against, but it's not required.
 
 ## User filters:
 * Sport (No selection, Basketball, Tennis, Soccer, Badminton, Baseball, Sprinting, Volleyball, American Football)-> Select one
