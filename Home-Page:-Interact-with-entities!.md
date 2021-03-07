@@ -1,5 +1,8 @@
 # Home Page
 
+At the top of the page is a navbar. The navbar allows you to go to many different parts of the page. If you click on "My Games" for the navbar, you should be able to view a list of games you are currently in. If you click on the view/edit profile link, you should be able to view your profile and edit your profile later if needed. If you click go home, you should go to the home page. And finally, if you click the logout link, you should navigate to the front page of our app that contains the links to sign up and login.
+
+
 Near the top of the home page, the user has a change to create a game with filters. To do this, simply go to the top of the app, and click the button "Create game now!" to be redirected to a page with many search filters.
 
 Also, in the home page, the logged in user has the chance to search for games or users based on a set of filters. To search, first go to the first filter and choose "People" or "Games" based on whether you want to find new people to play one on one games with or find new games to participate in. After selecting "People", you should select some of the next few filters in order to get more specific people to play against, but it's not required.
