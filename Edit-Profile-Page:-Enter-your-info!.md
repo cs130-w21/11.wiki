@@ -20,5 +20,9 @@ And here is a good view of the bottom section of the profile filled out correctl
 ![FinalProfileBottomInfo](https://user-images.githubusercontent.com/32727583/110226330-2296a880-7ea3-11eb-9fd9-0839e21f8226.PNG)
 
 ## ## Note: 
-Make sure that you input all information for the profile on this page! If an empty string is inputted, that will be inputted to the server. Since this page is the "edit profile page", make sure that you enter all the information you want to represent your account as, even if you've entered it in the sign up step or earlier!
+Make sure that you input all information for the profile on this page! If an empty string is inputted, that will be inputted to the server. Since this page is the "edit profile page", make sure that you enter all the information you want to represent your account as, even if you've entered it in the sign up step or earlier! We feel this is important because in order to use this app to the fullest, you would need to enter all the information necessary so you become visible to other users.
+
+If the "Submit" button is clicked, all information will be saved in our database, and your profile should be updated if you visit the "view profile" page. You will also be redirected to the home page.
+
+If the "Cancel" button is clicked, all information will not be saved in the database, and you'll be redirected to the home page.
  
