@@ -14,10 +14,10 @@ There are many fields that the user can choose to enter, but be sure to fill all
 * Enter the times you are available for each day of the week to play the sport. This can be entered in a string form (3 pm - 4pm, 6pm -7 pm, 10 am - 11 am). Preferably enter the times you are available in a clear way so others can see your availability and join a one on one game with you based on your availability.
 
 Here is a good view of the top section of the profile filled out correctly: 
-![FinalProfileTopInfo](https://user-images.githubusercontent.com/32727583/110226289-c6cc1f80-7ea2-11eb-9bcc-a5cd6050f495.PNG)
+![FinalProfileTopInfo](https://user-images.githubusercontent.com/32727583/110260949-1d992e00-7f63-11eb-83d6-4ebd457daaa9.PNG)
 
 And here is a good view of the bottom section of the profile filled out correctly: 
-![FinalProfileBottomInfo](https://user-images.githubusercontent.com/32727583/110226330-2296a880-7ea3-11eb-9fd9-0839e21f8226.PNG)
+![FinalProfileBottomInfo](https://user-images.githubusercontent.com/32727583/110261023-5cc77f00-7f63-11eb-9d8a-fafdf770c4e5.PNG)
 
 ## ## Note: 
 Make sure that you input all information for the profile on this page! If an empty string is inputted, that will be inputted to the server. Since this page is the "edit profile page", make sure that you enter all the information you want to represent your account as, even if you've entered it in the sign up step or earlier! We feel this is important because in order to use this app to the fullest, you would need to enter all the information necessary so you become visible to other users.
