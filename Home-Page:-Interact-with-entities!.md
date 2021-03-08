@@ -67,3 +67,5 @@ If you click the button to join the game, since the user has joined the game, th
 
 
 When joining or leaving a game, you stay at the home page.
+
+Finally, there is a view participants page, which allows you to view the participants in a game. This takes you to another page.
