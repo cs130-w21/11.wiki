@@ -21,8 +21,13 @@ Also, in the home page, the logged in user has the chance to search for games or
 
 Below, you'll see a screen shot of good input filters:
 
+![FinalPeopleSearchFilters](https://user-images.githubusercontent.com/32727583/110262136-8e424980-7f67-11eb-95b4-0c41ff6c3e2c.PNG)
+
 
 And below, you'll see a screen shot of how the home page will look like after clicking "Submit search filters!" for people:
+
+![image](https://user-images.githubusercontent.com/32727583/110262229-e4af8800-7f67-11eb-873a-a4855b451206.png)
+
 
 ### Interactions with other users after search:
 
