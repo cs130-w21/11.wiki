@@ -47,7 +47,8 @@ The main action the user can do after searching for people is to click the "Join
 
 Below, you'll see a screen shot of how good input filters for a "games search" looks like.
 
-Below, you'll see a screen shot of how the home page will look like after clicking "Submit search filters!" for games:
+![FinalGamesSearchFilters](https://user-images.githubusercontent.com/32727583/110262353-47088880-7f68-11eb-8f14-de2be13f786f.PNG)
+
 
 ### Interaction with other games after a search:
 
@@ -55,8 +56,14 @@ After searching for games, you'll see a list of games displayed that are not yet
 
 There are also two buttons, allowing the user to join a game and view the game participants. After clicking the button to view the game participants, you'll be redirected to a game participants page, showing the game participants.
 
-Initially, before you join a game, the button asks you to join a game and looks like so:
+Initially, before you join a game, the searched games will show, or no games will show if nothing was searched. The button asks you to join a game and looks like so:
+
+![FinalGameSearchResult](https://user-images.githubusercontent.com/32727583/110262549-f04f7e80-7f68-11eb-90a7-bdb51b248a7f.PNG)
+
 
 If you click the button to join the game, since the user has joined the game, the text of the button should now ask you to leave the game and look like so:
+
+![FinalJoinedGameSearchResult](https://user-images.githubusercontent.com/32727583/110263372-563d0580-7f6b-11eb-993e-e083e8373edb.PNG)
+
 
 When joining or leaving a game, you stay at the home page.
